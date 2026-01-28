@@ -10,5 +10,6 @@ public class Problem7 {
         double price = input.nextInt();
         double cost=distance * price / efficiency;
         System.out.printf("The cost is %.2f\n", cost);
+
     }
     }

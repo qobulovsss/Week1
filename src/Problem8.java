@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class problem8 {
+public class Problem8 {
     public static void main(){
         Scanner input= new Scanner(System.in);
         System.out.print("Enter four digit integer: ");
@@ -18,6 +18,7 @@ public class problem8 {
 
         System.out.print(digit1+" + "+digit2+" + "+digit3+" + "+digit4+" = "+sum);
         input.close();
+
 
     }
 }

@@ -15,5 +15,6 @@ public class problem9 {
         System.out.print(min+" "+mid+" "+max);
         input.close();
 
+
     }
 }

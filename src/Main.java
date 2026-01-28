@@ -7,5 +7,6 @@ double area = width * height;
 double peri = 2* (width + height);
 System.out.printf("The area is %.2f\n", area);
 System.out.printf("The peri is: %.2f", peri);
+
 }
 }
